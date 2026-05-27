@@ -1,0 +1,6 @@
+{
+  "name": "CipherNet",
+  "description": "A secure professional networking platform with robust end-to-end encrypted messaging, peer discovery, and professional feed updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
